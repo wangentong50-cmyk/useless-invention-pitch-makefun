@@ -1,13 +1,11 @@
-// The Useless Invention Pitch Tank — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// Useless Invention Pitch Tank — a one-line pitch for a gadget nobody needs.
+// The gag: an umbrella hat that protects exactly one body part and floods the rest.
+// The program writes the pitch to /output/entry.txt and prints it.
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const LINE =
-  `Introducing the Self-Folding Laundry Basket: it folds your laundry, then unfolds it to check its work, then bills you overtime for the rework.`;
+const pitch =
+  "Meet the Umbrella Hat 2.0: a hat that keeps your head dry while flooding the rest of you, now with a built-in drain for the rain it collects on purpose.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+writeFileSync("/output/entry.txt", pitch, "utf8");
+console.log(pitch);
