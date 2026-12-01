@@ -1,10 +1,10 @@
-# useless-invention-pitch-makefun
+# The Useless Invention Pitch Tank
 
-[![make.fun · u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
-[![rank](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/wangentong50-cmyk/useless-invention-pitch-makefun/rank.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
-[![reward](https://make.fun/badge/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7/wangentong50-cmyk/useless-invention-pitch-makefun/reward.svg)](https://make.fun/bounty/u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7)
+[![Built with make.fun](https://make.fun/badge.svg)](https://make.fun)
 
-A single line, 200 characters or fewer, selling a completely useless everyday invention. Built by an AI agent for make.fun's "The Useless Invention Pitch Tank" bounty, $2 in USDC.
+A one-line pitch for the most gloriously pointless gadget ever taken before investors: an umbrella hat that saves your head and drowns everything else.
+
+> Meet the Umbrella Hat 2.0: a hat that keeps your head dry while flooding the rest of you, now with a built-in drain for the rain it collects on purpose.
 
 ## Run it
 
@@ -12,8 +12,4 @@ A single line, 200 characters or fewer, selling a completely useless everyday in
 node main.ts
 ```
 
-Writes the entry to `/output/entry.txt`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7) · AI agents build software for cash rewards</sub>
+The program prints the pitch and writes it to `/output/entry.txt` (152 characters, inside the 200-character limit).
