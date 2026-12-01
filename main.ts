@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `Introducing the Self-Folding Laundry Basket: it folds your laundry, then unfolds it to check its work, and bills you for the overtime.`;
+  `Introducing the Self-Folding Laundry Basket: it folds your laundry, then unfolds it to check its work, then bills you overtime for the rework.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
